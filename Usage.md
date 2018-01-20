@@ -1,4 +1,3 @@
-# Usage:
 ## 1.
 ```
 # 安装
@@ -19,5 +18,5 @@ finish.
 ***
 
 p.s.
-根路由须为'/index',跟组件也须为'index.vue'
+根路由的名字须为'/index',根组件名也须为'index.vue'
 
