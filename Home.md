@@ -2,6 +2,8 @@
 ## 1.
 ```
 # 安装
+npm install tplser
+npm install then-fs
 npm install routeadd
 ```
 ## 2.
